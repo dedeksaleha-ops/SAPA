@@ -1,0 +1,18 @@
+
+@import "./Login.css";
+
+.register-card {
+  max-width: 500px;
+}
+
+.register-card .auth-brand {
+  margin-bottom: 23px;
+}
+
+.register-card .auth-heading {
+  margin-bottom: 23px;
+}
+
+.register-card .auth-field {
+  margin-bottom: 15px;
+}

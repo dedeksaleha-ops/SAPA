@@ -1,0 +1,152 @@
+
+.dashboard-page {
+  min-height: 80vh;
+  padding: 45px 7%;
+  background: #f1f7f9;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dashboard-eyebrow {
+  color: #0d7188;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.dashboard-header h1 {
+  margin: 7px 0;
+  color: #173b5e;
+  font-size: 28px;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  color: #075b7c;
+  background: white;
+  border: 1px solid #dce5eb;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px;
+  color: white;
+  background: linear-gradient(120deg, #173b5e, #0d7188);
+  border-radius: 15px;
+}
+
+.dashboard-welcome h2 {
+  margin: 0 0 10px;
+  font-size: 23px;
+}
+
+.dashboard-welcome p {
+  max-width: 500px;
+  margin: 0;
+  color: #e0f1f4;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dashboard-section-title {
+  margin: 35px 0 18px;
+  color: #173b5e;
+  font-size: 20px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.dashboard-menu {
+  padding: 24px;
+  color: inherit;
+  text-decoration: none;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.dashboard-menu:hover {
+  transform: translateY(-3px);
+  border-color: #43bdca;
+  box-shadow: 0 8px 20px rgba(23, 59, 94, 0.07);
+}
+
+.dashboard-menu-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #075b7c;
+  background: #e8f5f7;
+  border-radius: 10px;
+}
+
+.dashboard-menu h3 {
+  margin: 18px 0 8px;
+  color: #173b5e;
+  font-size: 16px;
+}
+
+.dashboard-menu p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.route-loading {
+  padding: 80px 20px;
+  text-align: center;
+  color: #718096;
+}
+
+@media (max-width: 750px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-page {
+    padding: 30px 5%;
+  }
+
+  .dashboard-header h1 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dashboard-welcome {
+    padding: 22px;
+  }
+}
